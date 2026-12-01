@@ -1,15 +1,14 @@
-# BMIS 235 · HTML-3 · Links + CSS: Your Own Site
+# HTML-4: FLORENCE
 
-**Name:** ADALAYDA
+**By :** ADALAYDA 
 **GU username:** ADALAYDA RIOS
 
-My live page: https://ADALAYDAR.github.io/bmis235-html-3/
+My live page: [[https://ADALAYDAR.github.io/bmis235-html-3/]
 
-Instructions: https://gu-27.github.io/html-module/html-3.html
+## My path 
+Path 1 - By hand, and why I picked it. 
 
-## What's in this folder
-
-- `index.html` — your home page (keep this name)
-- `page1.html`, `page2.html`, `page3.html` — rename these to your own page names
-- `styles.css` — your brand: one file that styles every page linked to it
-- `img/` — your menu images (replace these with the ones you make in Excel)
+## By hand vs by AI
+** I made:** The Pages, menu, color scheme, uploaded the images, wrote the information. I adopted the image block, the header block, and the contact block. 
+**AI made:** nothing 
+**I checked it by:** Clicking on every link to make sure they worked and made sure that each picture and block was added to the page. 
